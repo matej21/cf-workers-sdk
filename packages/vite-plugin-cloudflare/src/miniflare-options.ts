@@ -420,6 +420,8 @@ export async function getDevMiniflareOptions(config: {
 								},
 								resolvedPluginConfig.cloudflareEnv,
 								{
+									imagesLocalMode:
+										resolvedPluginConfig.experimental.imagesLocalMode,
 									remoteProxyConnectionString:
 										remoteProxySessionData?.session
 											?.remoteProxyConnectionString,
@@ -737,6 +739,8 @@ export async function getPreviewMiniflareOptions(config: {
 					workerConfig,
 					undefined,
 					{
+						imagesLocalMode:
+							resolvedPluginConfig.experimental.imagesLocalMode,
 						remoteProxyConnectionString:
 							remoteProxySessionData?.session?.remoteProxyConnectionString,
 						remoteBindingsEnabled:

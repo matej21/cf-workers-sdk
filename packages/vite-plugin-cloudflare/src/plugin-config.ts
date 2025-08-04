@@ -36,6 +36,8 @@ interface Experimental {
 	headersAndRedirectsDevModeSupport?: boolean;
 	/** Experimental support for remote bindings (where bindings configured with `remote: true` access remote resources). */
 	remoteBindings?: boolean;
+	/** Use a local lower-fidelity implementation of the Images binding. */
+	imagesLocalMode?: boolean;
 }
 
 export interface PluginConfig extends EntryWorkerConfig {
